@@ -1,5 +1,6 @@
 ## References:
 
+1. [Z-Score: Definition, Formula and Calculation](https://www.statisticshowto.datasciencecentral.com/probability-and-statistics/z-score/)
 1. [Standard Score](https://statistics.laerd.com/statistical-guides/standard-score.php)
 1. [What is a z-score?](http://pro.arcgis.com/en/pro-app/tool-reference/spatial-statistics/what-is-a-z-score-what-is-a-p-value.htm)
 1. [What are Z-scores?](http://statistics-help-for-students.com/What_are_Z_scores.htm#.W9F-WxMza8o)
